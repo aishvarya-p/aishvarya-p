@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220">
+  <defs>
+    <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.06"/>
+    </pattern>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e0af68"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#7aa2f7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#bb9af7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0f111a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="220" rx="16" fill="#0f111a"/>
+  <rect width="900" height="220" rx="16" fill="url(#dots)"/>
+  <rect width="900" height="220" rx="16" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="15.25" fill="none" stroke="#24283b" stroke-width="1.5"/>
+  <text x="52" y="54" fill="#7aa2f7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2.2">EXHIBIT INDEX · 2026</text>
+  <text x="52" y="112" fill="#e6e9f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="40" font-weight="600" letter-spacing="-0.8">Aishvarya Perumalsamy</text>
+  <text x="52" y="148" fill="#9aa5ce" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="16" font-weight="400">Computer Science &amp; Engineering · AI/ML, Security &amp; Thoughtful Web Craft</text>
+  <rect x="52" y="172" width="120" height="2.5" rx="1.25" fill="url(#accent)"/>
+  <text x="186" y="177" fill="#565f89" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2">COIMBATORE, IN · SREC</text>
+  <g transform="translate(765, 110)" opacity="0.9">
+    <circle cx="0" cy="0" r="54" fill="none" stroke="#292e42" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="38" fill="none" stroke="#7aa2f7" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 5"/>
+    <path d="M 0 -24 L 22 0 L 0 24 L -22 0 Z" fill="none" stroke="url(#accent)" stroke-width="1.6"/>
+    <circle cx="0" cy="0" r="4" fill="#e0af68"/>
+    <circle cx="0" cy="-54" r="2.5" fill="#7aa2f7"/>
+    <circle cx="54" cy="0" r="2.5" fill="#bb9af7"/>
+  </g>
+</svg>
