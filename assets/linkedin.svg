@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="28" viewBox="0 0 98 28">
+  <rect width="98" height="28" rx="4" fill="#131521"/>
+  <g transform="translate(10, 6)">
+    <path fill="#7aa2f7" d="M13.6 0H2.4C1.1 0 0 1.1 0 2.4v11.2C0 14.9 1.1 16 2.4 16h11.2c1.3 0 2.4-1.1 2.4-2.4V2.4C16 1.1 14.9 0 13.6 0zM4.8 13.2H2.5V6h2.3v7.2zM3.6 5C2.9 5 2.3 4.4 2.3 3.7s.6-1.3 1.3-1.3 1.3.6 1.3 1.3S4.4 5 3.6 5zm9.9 8.2h-2.3V9.6c0-.9 0-2-1.2-2s-1.4.9-1.4 1.9v3.7H6.3V6h2.2v1h.03c.31-.58 1.06-1.2 2.18-1.2 2.33 0 2.76 1.53 2.76 3.53v3.87z"/>
+  </g>
+  <text x="34" y="18" fill="#e6e9f5" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="10" font-weight="700" letter-spacing="1.1">LINKEDIN</text>
+</svg>
