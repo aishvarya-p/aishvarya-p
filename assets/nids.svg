@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 165" width="430" height="165">
+  <defs>
+    <radialGradient id="nidsGlow" cx="85%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#7dcfff" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#131521" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="430" height="165" rx="14" fill="#131521"/>
+  <rect width="430" height="165" rx="14" fill="url(#nidsGlow)"/>
+  <rect x="0.75" y="0.75" width="428.5" height="163.5" rx="13.25" fill="none" stroke="#262a3d" stroke-width="1.5"/>
+  <text x="26" y="34" fill="#7dcfff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.6">03 · CYBERSECURITY</text>
+  <g transform="translate(370, 39)" fill="none">
+    <circle cx="0" cy="0" r="18" stroke="#7dcfff" stroke-opacity="0.28" stroke-width="1"/>
+    <circle cx="0" cy="0" r="11" stroke="#7dcfff" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="0" y1="0" x2="12" y2="-12" stroke="#7dcfff" stroke-width="1.4"/>
+    <circle cx="0" cy="0" r="2.5" fill="#7dcfff"/>
+    <circle cx="-8" cy="7" r="2" fill="#f7768e"/>
+  </g>
+  <text x="26" y="76" fill="#e6e9f5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="21" font-weight="600">Network Intrusion Detection</text>
+  <text x="26" y="102" fill="#9aa5ce" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">Tri-engine NIDS: Isolation Forest ML,</text>
+  <text x="26" y="120" fill="#9aa5ce" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13">rules &amp; stateful port-scan correlation.</text>
+  <text x="26" y="146" fill="#565f89" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Python · FastAPI · SQLite · React SOC</text>
+</svg>
