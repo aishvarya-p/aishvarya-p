@@ -66,12 +66,6 @@
 ### Activity
 
 <p align="center">
-  <img height="158" src="https://github-readme-stats.vercel.app/api?username=aishvarya-p&show_icons=true&hide_border=false&bg_color=131521&border_color=262a3d&title_color=7aa2f7&icon_color=bb9af7&text_color=9aa5ce&rank_icon=github" alt="GitHub Stats" />
-  &nbsp;
-  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aishvarya-p&layout=compact&hide_border=false&bg_color=131521&border_color=262a3d&title_color=7aa2f7&text_color=9aa5ce" alt="Top Languages" />
-</p>
-
-<p align="center">
   <img height="155" src="https://streak-stats.demolab.com/?user=aishvarya-p&background=131521&border=262a3d&ring=bb9af7&fire=e0af68&currStreakLabel=7aa2f7&sideLabels=9aa5ce&currStreakNum=e6e9f5&sideNums=e6e9f5&dates=565f89" alt="Contribution Streak" />
 </p>
 
