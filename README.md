@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aishvarya-perumalsamy-56388437b/">LinkedIn</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:aishvaryap07@gmail.com">Email</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://afterglow-wheat.vercel.app/">Afterglow</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://mutation-impact-ai.onrender.com/">Mutation Impact AI</a>
+  <a href="https://www.linkedin.com/in/aishvarya-perumalsamy-56388437b/">
+    <img src="https://img.shields.io/badge/-LinkedIn-131521?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/aishvarya-p">
+    <img src="https://img.shields.io/badge/-GitHub-131521?style=for-the-badge&logo=github&logoColor=bb9af7" alt="GitHub" />
+  </a>
 </p>
 
 <br/>
