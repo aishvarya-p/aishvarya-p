@@ -1,151 +1,82 @@
-
-<div align="center">
-
-# Hi, I'm Aishvarya Perumalsamy 👋
-
-### Computer Science & Engineering Student | AI/ML & Cloud Computing Enthusiast
-
-Building practical solutions, exploring intelligent systems, and learning through hands-on projects.
-
-[![GitHub](https://img.shields.io/badge/GitHub-aishvarya--p-181717?style=flat&logo=github)](https://github.com/aishvarya-p)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/aishvarya-perumalsamy-56388437b/)
-
-</div>
-
----
-
-## 👩‍💻 About Me
-
-I'm a Computer Science and Engineering student at **Sri Ramakrishna Engineering College**, passionate about using technology to solve meaningful problems.
-
-I enjoy learning by building — turning concepts into working applications, experimenting with new technologies, and continuously strengthening my programming fundamentals.
-
-My primary areas of interest include:
-
-- 🤖 Artificial Intelligence & Machine Learning
-- ☁️ Cloud Computing and Cloud-Native Technologies
-- 💻 Software Development and Problem Solving
-- 🌐 Full-Stack Development
-- 🔍 Data Structures and Algorithms
-
-I believe that meaningful progress comes from understanding the fundamentals, building consistently, and learning from every project.
-
----
-
-## 🚀 Featured Projects
-
-### 🧬 AI-Based Mutation Impact Prediction
-An AI/ML project focused on predicting the functional and clinical impact of genetic variants.
-
-- Explores the classification of genetic variants using machine learning.
-- Works with publicly available genetic variation and clinical annotation data.
-- Aims to make mutation analysis more accessible through an intelligent prediction system.
-
-**Tech Stack:** Python, Machine Learning, FastAPI, Pandas
-
-[View Repository](https://github.com/aishvarya-p/mutation-impact-ai)
-
----
-
-### 💊 Smart Medicine Box
-An IoT-based medicine dispensing system designed to support scheduled medication reminders and dispensing.
-
-- Uses an ESP32 microcontroller for system control.
-- Integrates RTC-based scheduling and servo-assisted dispensing.
-- Provides LCD and buzzer notifications.
-- Includes missed-dose detection and status monitoring.
-
-**Tech Stack:** ESP32, Embedded C/C++, RTC, LCD, Servo Motor, IoT
-
-[View Repository](https://github.com/aishvarya-p/smart-medicine-box)
-
----
-
-### 🏨 Hotel Management System
-A full-stack application designed to manage hotel operations and administrative workflows.
-
-- Implements room and hotel management functionality.
-- Uses a backend architecture with REST APIs.
-- Integrates a database for persistent data management.
-- Includes an administrative dashboard.
-
-**Tech Stack:** React, Spring Boot, REST APIs, MySQL
-
-[View Repository](https://github.com/aishvarya-p/Hotel-Management-System)
-
----
-
-### 🛡️ Network Intrusion Detection System
-A cybersecurity-oriented project exploring network threat detection using machine learning and rule-based techniques.
-
-- Combines machine learning and rule-based detection.
-- Explores stateful threat correlation.
-- Includes a dashboard for security monitoring.
-
-**Tech Stack:** Python, Machine Learning, React
-
-[View Repository](https://github.com/aishvarya-p/network-intrusion-detection-system)
-
----
-
-## 🛠️ Technical Skills
-
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,c,java,js" />
+<p align="center">
+  <img src="./assets/header.svg" alt="Aishvarya Perumalsamy — Exhibit Index" width="100%" />
 </p>
 
-### Technologies & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,spring,mysql,git,github,vscode" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/aishvarya-perumalsamy-56388437b/">LinkedIn</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:aishvaryap07@gmail.com">Email</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://afterglow-wheat.vercel.app/">Afterglow</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://mutation-impact-ai.onrender.com/">Mutation Impact AI</a>
 </p>
 
-### Areas of Interest
-- Artificial Intelligence & Machine Learning
-- Cloud Computing
-- Internet of Things
-- Backend Development
-- Data Structures & Algorithms
+<br/>
 
----
+### Selected Exhibits
 
-## 🌱 Currently Learning
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://afterglow-wheat.vercel.app/">
+        <img src="./assets/afterglow.svg" alt="Afterglow" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/aishvarya-p/mutation-impact-ai">
+        <img src="./assets/mutation-impact.svg" alt="Mutation Impact AI" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/aishvarya-p/network-intrusion-detection-system">
+        <img src="./assets/nids.svg" alt="Network Intrusion Detection System" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/aishvarya-p/quantaquest">
+        <img src="./assets/quantaquest.svg" alt="QuantaQuest" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/aishvarya-p/smart-medicine-box">
+        <img src="./assets/smart-medbox.svg" alt="Smart Medicine Box" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-- Strengthening Data Structures and Algorithms
-- Exploring Machine Learning concepts and model development
-- Learning Cloud Computing fundamentals
-- Improving backend development and API design
-- Building more structured and maintainable software projects
+<br/>
 
----
+### Toolkit
 
-## 📊 GitHub Overview
+| Domain | Stack |
+| :--- | :--- |
+| **Languages** | `Python` · `TypeScript` · `JavaScript` · `C / C++` · `Java` |
+| **Web & APIs** | `React` · `FastAPI` · `Tailwind CSS` · `Vite` · `Spring Boot` |
+| **Data & ML** | `Scikit-Learn` · `Pandas` · `NumPy` · `SQLite` · `MySQL` |
+| **Hardware & Tools** | `ESP32` · `Arduino IDE` · `Git` · `GitHub` · `VS Code` |
 
-<div align="center">
+<br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=aishvarya-p&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
+### Activity
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aishvarya-p&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+<p align="center">
+  <img height="158" src="https://github-readme-stats.vercel.app/api?username=aishvarya-p&show_icons=true&hide_border=false&bg_color=131521&border_color=262a3d&title_color=7aa2f7&icon_color=bb9af7&text_color=9aa5ce&rank_icon=github" alt="GitHub Stats" />
+  &nbsp;
+  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aishvarya-p&layout=compact&hide_border=false&bg_color=131521&border_color=262a3d&title_color=7aa2f7&text_color=9aa5ce" alt="Top Languages" />
+</p>
 
-<img src="https://streak-stats.demolab.com?user=aishvarya-p&theme=tokyonight&hide_border=true" />
+<p align="center">
+  <img height="155" src="https://streak-stats.demolab.com/?user=aishvarya-p&background=131521&border=262a3d&ring=bb9af7&fire=e0af68&currStreakLabel=7aa2f7&sideLabels=9aa5ce&currStreakNum=e6e9f5&sideNums=e6e9f5&dates=565f89" alt="Contribution Streak" />
+</p>
 
-</div>
+<br/>
 
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with fellow developers, students, and technology enthusiasts.
-
-- **GitHub:** [aishvarya-p](https://github.com/aishvarya-p)
-- **LinkedIn:** [Aishvarya Perumalsamy](https://www.linkedin.com/in/aishvarya-perumalsamy-56388437b/)
-
----
-
-<div align="center">
-
-### Thanks for visiting my profile! 💙
-
-*Learning. Building. Improving — one project at a time.*
-
-</div>
+<p align="center">
+  <sub>Curated slowly · Sri Ramakrishna Engineering College · 2026</sub>
+</p>
