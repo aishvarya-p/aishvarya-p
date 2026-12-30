@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aishvarya-perumalsamy-56388437b/">
-    <img src="https://img.shields.io/badge/-LinkedIn-131521?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" />
+    <img src="./assets/linkedin.svg" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/aishvarya-p">
